@@ -82,7 +82,7 @@ The menu replaces the customer's menu cart with yours. They can still change it 
 | Field | Where the customer goes | If it's not set |
 | --- | --- | --- |
 | `autoSuccessUrl` | Straight after placing the order. When paying with Stronghold, the confirmation shows the payment link and a button back instead. | The menu's order confirmation |
-| `continueShoppingUrl` | The button back to you on the menu's confirmation | No button |
+| `continueShoppingUrl` | A **Return to {your domain}** button on the checkout, in place of the menu's Continue Shopping, and on the order confirmation | The checkout's Continue Shopping goes to the dispensary's menu, and the confirmation has no button back |
 
 Both take an `http` or `https` URL, or a link into your mobile app (e.g. `myapp://orders/complete`), of at most 2048 characters.
 

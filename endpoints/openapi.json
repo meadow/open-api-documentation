@@ -2683,7 +2683,7 @@
                   },
                   "continueShoppingUrl": {
                     "type": "string",
-                    "description": "The button back to you on the menu's order confirmation: an `http` or `https` URL, or a link into your mobile app (e.g. `myapp://orders`). Max 2048 characters."
+                    "description": "Where the checkout's Continue Shopping button goes, and the button back to you on the menu's order confirmation: an `http` or `https` URL, or a link into your mobile app (e.g. `myapp://orders`). Max 2048 characters."
                   },
                   "autoSuccessUrl": {
                     "type": "string",
@@ -6508,7 +6508,7 @@
           "continueShoppingUrl": {
             "type": "string",
             "nullable": true,
-            "description": "The button back to you on the menu's order confirmation"
+            "description": "Where the checkout's Continue Shopping button goes, and the button back to you on the menu's order confirmation"
           },
           "autoSuccessUrl": {
             "type": "string",
