@@ -3110,7 +3110,7 @@
                     "tz": {
                       "type": "string",
                       "description": "The timezone name of the organization. This value should be used to adjust UTC times found throughout the API",
-                      "enum": ["America/Los_Angeles", "US/Mountain", "US/Central", "US/Eastern"]
+                      "enum": ["America/Los_Angeles", "America/Denver", "America/Chicago", "America/New_York"]
                     }
                   }
                 },
